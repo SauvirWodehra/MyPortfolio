@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sauvir Wodehra | Software Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Sauvir Wodehra</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Sauvir Wodehra</span></h1>
+            <h2><span class="typing-text">Software Engineer | Full-Stack Developer</span></h2>
+            <p>I build scalable, secure, and performant web applications and specialize in backend architecture and AI integrations.</p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <p id="about-text">
+                I am a Computer Science and Engineering student at the Indian Institute of Information Technology (IIIT), Kota. I specialize in engineering robust full-stack applications using React, Node.js, Next.js, and Spring Boot. With a strong foundation in data structures and algorithms—having solved over 700 problems across competitive platforms—I am passionate about designing scalable systems, implementing distributed architecture, and integrating Generative AI solutions. 
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-light">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-container" id="skills-list">
+            
+            <div class="skill-category">
+                <h3>Languages</h3>
+                <div class="skill-tags">
+                    <span>Java</span>
+                    <span>C++</span>
+                    <span>Python</span>
+                    <span>C</span>
+                    <span>Dart</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Frameworks & Libraries</h3>
+                <div class="skill-tags">
+                    <span>React.js</span>
+                    <span>Next.js 15</span>
+                    <span>Spring Boot</span>
+                    <span>Node.js</span>
+                    <span>Flutter</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>Databases & Infrastructure</h3>
+                <div class="skill-tags">
+                    <span>PostgreSQL</span>
+                    <span>MySQL</span>
+                    <span>Redis</span>
+                    <span>Kafka</span>
+                    <span>Docker</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h3>AI & Machine Learning</h3>
+                <div class="skill-tags">
+                    <span>GenAI API</span>
+                    <span>LangChain</span>
+                    <span>Vector Databases</span>
+                    <span>TensorFlow</span>
+                    <span>Scikit-learn</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid" id="projects-list">
+            
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>Quick Court</h3>
+                    <p class="tech-stack">React.js | Node.js | PostgreSQL | Redis</p>
+                    <p>A scalable full-stack sports venue booking platform supporting 1,000+ active users. Engineered distributed locking mechanisms with Redis to eliminate double-booking conflicts and optimized real-time data sync with Socket.IO.</p>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/SauvirWodehra/QuickCourt_" target="_blank" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://drive.google.com/file/d/1IDYlBv8OFWsvW4taal0nMkaY8F6nGBJr/view?usp=sharing" target="_blank" class="btn secondary-btn"><i class="fas fa-play"></i> Demo</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>Edura</h3>
+                    <p class="tech-stack">Next.js 15 | Spring Boot | AI Integration</p>
+                    <p>An AI-integrated educational platform catering tailored content to multiple distinct user personas. Improved frontend rendering performance by 30% through structural UI optimizations and built advanced progress tracking logic.</p>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/SauvirWodehra/Edura.LearningApp" target="_blank" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>Trader Sentiment Analysis</h3>
+                    <p class="tech-stack">Python | Pandas | Data Visualization</p>
+                    <p>Built a comprehensive dashboard to visualize and analyze trader sentiment using static financial data. Applied data science principles and visualization libraries to track market trends and sentiment shifts over time.</p>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/SauvirWodehra/Trader_Sentiment_Analysis" target="_blank" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-content">
+                    <h3>Cryptography & Security</h3>
+                    <p class="tech-stack">C++ | Zero-Knowledge Proofs | Triple DES</p>
+                    <p>Developed robust implementations of complex cryptographic algorithms including Triple DES and block cipher modes. Researched network security shortcomings and explored the mathematical foundations of Zero-Knowledge Proofs (ZKP).</p>
+                </div>
+                <div class="project-links">
+                    <a href="https://github.com/SauvirWodehra" target="_blank" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="awards" class="section bg-light">
+        <h2 class="section-title">Certifications & Awards</h2>
+        <div class="timeline" id="awards-list">
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>National Semifinalist</h3>
+                    <h4>Flipkart GRID 7.0</h4>
+                    <p>Selected among top teams nationwide out of 160,000+ participants for problem-solving and system design excellence. <a href="https://drive.google.com/file/d/1rVujLT8bbs4_xJr4chYsBf5iaU7lnCZN/view" target="_blank">View Certificate</a></p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Software Engineering Virtual Experience</h3>
+                    <h4>JPMorgan Chase & Co.</h4>
+                    <p>Completed industry-grade backend software engineering and system design tasks. <a href="https://drive.google.com/file/d/1isj32XuUK8RP68WWLPq1yNSyQ7q57QMT/view" target="_blank">View Certificate</a></p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Hackathon Victories</h3>
+                    <h4>Hack to Crack 2.0 & Odoo Hackathon 2025</h4>
+                    <p>Secured 1st Place in Hack to Crack 2.0 (surpassing 50+ teams) and ranked as a Top 10 Finalist in Odoo Hackathon 2025 (among 6,000+ teams).</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Academic Excellence</h3>
+                    <h4>JEE Main 2023</h4>
+                    <p>Attained All India Rank (AIR) 27,466, placing in the Top 1.9% globally.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="leadership" class="section">
+        <h2 class="section-title">Position of Responsibility</h2>
+        <div class="timeline" id="experience-list">
+            
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Senior Technical Lead</h3>
+                    <h4>Paryavaran Shakti Club | Aug 2024 - Present</h4>
+                    <p>Managed a cross-functional team of 50+ members to develop 10+ sustainability applications, increasing overall project delivery efficiency. Facilitated 20+ technical workshops on system design and agile methodologies, significantly accelerating new member onboarding.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-content">
+            <p style="text-align: center; margin-bottom: 2rem;">I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+            <div class="social-links" style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                <a href="https://www.linkedin.com/in/sauvir-wodehra-032821257/" target="_blank" class="btn secondary-btn" id="linkedin-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com/SauvirWodehra" target="_blank" class="btn secondary-btn" id="github-link"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://codolio.com/profile/Sauvir" target="_blank" class="btn secondary-btn" id="codolio-link"><i class="fas fa-code"></i> Codolio</a>
+                <a href="mailto:sauvirwodehras3136@gmail.com" class="btn primary-btn" id="email-link"><i class="fas fa-envelope"></i> Email Me</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="current-year">2026</span> Sauvir Wodehra. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
